@@ -24,7 +24,7 @@ nurlan = {
 
 | Project | Problem | Result | Stack |
 |---|---|---|---|
-| [Bike traffic forecasting](https://github.com/USERNAME/flanders-bike-traffic) | 5 million hourly counts from 150 sensors in Flanders, joined with weather, holidays and location data | LightGBM, R² 0.93 one hour ahead. Served as a Shiny web app in Docker, with tests and CI | Python · LightGBM · Shiny · Docker |
+| [Bike traffic forecasting](https://github.com/Nurlan-Shabayev/flanders-bike-traffic) | 5 million hourly counts from 150 sensors in Flanders, joined with weather, holidays and location data | LightGBM, R² 0.93 one hour ahead. Served as a Shiny web app in Docker, with tests and CI | Python · LightGBM · Shiny · Docker |
 
 ### Recently updated
 
