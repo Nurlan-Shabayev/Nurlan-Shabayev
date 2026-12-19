@@ -1,16 +1,53 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner_dark.svg">
+  <img alt="Nurlan Shabayev, Data and ML Engineer. Background: hourly demand series with a model forecast" src="banner_light.svg" width="100%">
+</picture>
 
-<!--
-**Nurlan-Shabayev/Nurlan-Shabayev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Currently:** M.Sc. Statistics & Data Science at [KU Leuven](https://www.kuleuven.be/english/) (graduating June 2027), thesis on time-dependent ROC curves under dependent censoring<br>
+**Previously:** B.Sc. Mathematics at [Nazarbayev University](https://nu.edu.kz/)<br>
+**Based in:** Astana, Kazakhstan (UTC+5) · full overlap with European and Gulf working hours
 
-Here are some ideas to get you started:
+I build ML pipelines end to end: pulling raw data from APIs, cleaning it, training and validating models, and shipping them in containers that non-technical people can use. My statistics background is there to make sure the results hold up in production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```python
+nurlan = {
+    "role":      "Data & ML Engineer",
+    "builds":    ["ML pipelines", "forecasting models", "deployed web apps"],
+    "stack":     ["Python", "SQL", "PyTorch", "TensorFlow", "LightGBM", "Docker", "Git"],
+    "stats":     ["time series", "survival analysis", "mixed models", "Bayesian inference"],
+    "also":      ["R", "SAS (certified)", "MATLAB"],
+    "speaks":    ["English", "Kazakh", "Russian"],
+}
+```
+
+### Featured work
+
+| Project | Problem | Result | Stack |
+|---|---|---|---|
+| [Bike traffic forecasting](https://github.com/USERNAME/flanders-bike-traffic) | 5 million hourly counts from 150 sensors in Flanders, joined with weather, holidays and location data | LightGBM, R² 0.93 one hour ahead. Served as a Shiny web app in Docker, with tests and CI | Python · LightGBM · Shiny · Docker |
+
+### Recently updated
+
+<!-- recent:start -->
+*This list fills in automatically once there are public repositories.*
+<!-- recent:end -->
+
+### Toolbox
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS-0766D1?style=flat-square)
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nurlan-shabayev-81903626b)
+[![Email](https://img.shields.io/badge/nurlan.shabay@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nurlan.shabay@gmail.com)
