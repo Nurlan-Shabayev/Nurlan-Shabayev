@@ -31,7 +31,9 @@ nurlan = {
 ### Recently updated
 
 <!-- recent:start -->
-*This list fills in automatically once there are public repositories.*
+- [critical-illness-survival](https://github.com/Nurlan-Shabayev/critical-illness-survival): Survival analysis of 9,105 seriously ill hospital patients in R: Kaplan-Meier, RMST, Cox models with spline selection, proportional hazards checks, time-varying effects and AFT models. <sub>(Dec 2026 · R)</sub>
+- [lego-minifigure-classifier](https://github.com/Nurlan-Shabayev/lego-minifigure-classifier): Classify LEGO minifigures into 10 themes from a photo. PyTorch transfer learning with ConvNeXt-Tiny (0.918 test accuracy), grouped split to avoid leakage, Gradio app in Docker. <sub>(Dec 2026 · Python)</sub>
+- [flanders-bike-traffic](https://github.com/Nurlan-Shabayev/flanders-bike-traffic): End-to-end ML pipeline forecasting hourly bike traffic at 150 Flemish counting stations. LightGBM, Shiny app, Docker, CI. <sub>(Dec 2026 · Python)</sub>
 <!-- recent:end -->
 
 ### Toolbox
