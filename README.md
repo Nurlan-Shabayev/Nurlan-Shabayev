@@ -25,6 +25,8 @@ nurlan = {
 | Project | Problem | Result | Stack |
 |---|---|---|---|
 | [Bike traffic forecasting](https://github.com/Nurlan-Shabayev/flanders-bike-traffic) | 5 million hourly counts from 150 sensors in Flanders, joined with weather, holidays and location data | LightGBM, R² 0.93 one hour ahead. Served as a Shiny web app in Docker, with tests and CI | Python · LightGBM · Shiny · Docker |
+| [LEGO minifigure classifier](https://github.com/Nurlan-Shabayev/lego-minifigure-classifier) | Tell which of 10 themes a minifigure comes from, using one photo. 11,300 catalogue images | Fine-tuned ConvNeXt-Tiny: 0.918 test accuracy, 0.891 macro F1. Grouped split to stop near-duplicate leakage. Gradio app in Docker | Python · PyTorch · Gradio · Docker |
+| [Survival after critical illness](https://github.com/Nurlan-Shabayev/critical-illness-survival) | How much diagnosis drives survival for 9,105 seriously ill hospital patients | Showed that one hazard ratio per diagnosis hides the real pattern: coma has 8.8× the risk in the first month, but lower risk than chronic patients after 2 years. RMST, time-varying Cox and AFT models | R · survival · ggplot2 |
 
 ### Recently updated
 
